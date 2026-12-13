@@ -1,0 +1,36 @@
+# ---------------------------------------------------------------------------
+# R session artifacts: never commit these.
+# .RData is a binary workspace image that can hold stale objects and absolute
+# paths from one machine. .Rhistory is a personal, machine-specific log of the
+# commands typed in the console. Neither is needed to run the project.
+# ---------------------------------------------------------------------------
+.RData
+.Rdata
+.rda
+.Rhistory
+.Rapp.history
+.Ruserdata
+
+# RStudio project state (the .Rproj file itself is fine to commit)
+.Rproj.user/
+
+# knitr / rmarkdown intermediates
+*.knit.md
+cache/
+*_cache/
+*_files/
+
+# ---------------------------------------------------------------------------
+# Generated output. Re-created every time 02_analysis.R runs.
+# Uncomment the next two lines if you would rather keep figures out of git.
+# ---------------------------------------------------------------------------
+# plots/
+# *.png
+
+# ---------------------------------------------------------------------------
+# OS and editor cruft
+# ---------------------------------------------------------------------------
+.DS_Store
+Thumbs.db
+*.swp
+*~
